@@ -1,6 +1,6 @@
 cask "asyncgame" do
-  version "0.25.0"
-  sha256 "c266973281835e8b8d7b805d1890d8a301db913c93baa8d72c406dc2e1e86142"
+  version "0.26.0"
+  sha256 "224f0b7c5856f4f34e6f91dd5a858339af61795c1a47def947c92729bf3ddf63"
 
   url "https://updates.async.game/async.game-#{version}-macos.zip"
   name "async.game"
