@@ -4,7 +4,7 @@ cask "asyncgame" do
 
   url "https://updates.async.game/async.game-#{version}-macos.zip"
   name "async.game"
-  desc "Play board and card games with friends at your own pace"
+  desc "Board and card games with friends or new opponents, one turn at a time"
   homepage "https://async.game/"
 
   auto_updates true
